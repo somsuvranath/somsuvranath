@@ -57,6 +57,14 @@ With 2+ years in ESG assurance, I bridge sustainability domain knowledge with da
 
 ---
 
+### 🚀 Featured Business Intelligence Projects
+
+*   **[Corporate Carbon Decoupling Dashboard](https://github.com/somsuvranath/Corporate-Carbon-Decoupling-Dashboard)** 
+    *   **Domain:** ESG, Corporate Sustainability, & Financial Performance Analytics.
+    *   **Core Impact:** Developed an interactive Power BI architecture to analyze the relationship between enterprise financial growth (Revenue/Net Income) and environmental impact across 100 global companies.
+    *   **Technical Highlight:** Implemented dynamic DAX switching models (`SWITCH`, `ISFILTERED`, `ALL`) to toggle KPI context seamlessly between target achievers and target laggards while preserving exact global calculation denominators. 
+    *   👉 **[Click to View the Live Interactive Dashboard](https://app.powerbi.com/view?r=eyJrIjoiZjdkOTFjNDAtZDgzYy00NzRiLTk0MDAtODZjNzYzODczYzc3IiwidCI6IjdiYTdhM2JkLTc2MzYtNGY1ZC04MTFmLTYxNzExNWViMDBhMiJ9)**
+    
 ## 🧠 What I Bring
 - Strong understanding of ESG frameworks + real-world application  
 - Ability to convert raw data → structured insights → business decisions  
